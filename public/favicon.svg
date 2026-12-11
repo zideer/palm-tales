@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="掌心童话">
+  <rect width="64" height="64" rx="16" fill="#FFF9F0"/>
+  <circle cx="32" cy="32" r="23" fill="#F4E9D8"/>
+  <path d="M32 44c0-10 0-16 0-19" stroke="#8D735D" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  <path d="M32 30c-8-1-13-5-14-11 7-1 13 3 14 11Z" fill="#829A78"/>
+  <path d="M32 26c7-1 12-5 13-10-6-1-12 3-13 10Z" fill="#B8C7A7"/>
+  <path d="M40.5 32.5l1.6 3.6 3.9.4-2.9 2.7.8 3.8-3.4-1.9-3.4 1.9.8-3.8-2.9-2.7 3.9-.4 1.6-3.6Z" fill="#F4DFA8"/>
+  <circle cx="23" cy="41" r="1.7" fill="#E8A08D"/>
+</svg>

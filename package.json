@@ -1,0 +1,18 @@
+{
+  "name": "palm-tales",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "掌心童话 Palm Tales — 原创中文儿童童话与亲子共读网站",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/generate-sitemap.mjs",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "validate": "node scripts/validate-content.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}
