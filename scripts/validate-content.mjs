@@ -58,9 +58,9 @@ console.log('正文字数范围:', Math.min(...stories.map((s) => cjkCount(s.par
 console.log('平均字数:', Math.round(stories.reduce((sum, s) => sum + cjkCount(s.paragraphs.join('')), 0) / stories.length));
 console.log('全部习题数:', stories.reduce((sum, s) => sum + s.questions.length, 0));
 
-if (stories.length !== 30) errors.push(`故事数量为 ${stories.length}，应为 30`);
+if (stories.length !== 120) errors.push(`故事数量为 ${stories.length}，应为 120`);
 for (const [slug, count] of categoryCounts) {
-  if (count !== 6) errors.push(`分类 ${slug} 有 ${count} 篇，应为 6 篇`);
+  if (count !== 12) errors.push(`分类 ${slug} 有 ${count} 篇，应为 12 篇`);
 }
 
 if (errors.length) {

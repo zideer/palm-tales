@@ -307,6 +307,21 @@
 .theme-card:nth-child(5) .theme-card__art {
   border-radius: 52% 48% 56% 44% / 44% 55% 45% 56%;
 }
+.theme-card:nth-child(6) .theme-card__art {
+  border-radius: 46% 54% 42% 58% / 56% 45% 55% 44%;
+}
+.theme-card:nth-child(7) .theme-card__art {
+  border-radius: 55% 45% 58% 42% / 43% 57% 43% 57%;
+}
+.theme-card:nth-child(8) .theme-card__art {
+  border-radius: 43% 57% 51% 49% / 57% 44% 56% 43%;
+}
+.theme-card:nth-child(9) .theme-card__art {
+  border-radius: 53% 47% 45% 55% / 46% 56% 44% 54%;
+}
+.theme-card:nth-child(10) .theme-card__art {
+  border-radius: 48% 52% 57% 43% / 55% 46% 54% 45%;
+}
 
 .theme-card__art img {
   width: 100%;
@@ -1613,9 +1628,8 @@
   .theme-card:nth-child(2n) {
     margin-top: 0;
   }
-  .theme-card:nth-child(2),
-  .theme-card:nth-child(5) {
-    margin-top: 26px;
+  .theme-card:nth-child(10) {
+    grid-column: 2;
   }
   .why-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1737,9 +1751,8 @@
     gap: 18px;
   }
 
-  .theme-card:nth-child(2),
-  .theme-card:nth-child(5) {
-    margin-top: 0;
+  .theme-card:nth-child(10) {
+    grid-column: auto;
   }
 
   .theme-card__art {

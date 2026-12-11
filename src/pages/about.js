@@ -11,7 +11,7 @@ const FAQ = [
   },
   {
     q: '故事和插画是原创的吗？',
-    a: '三十篇故事均为本项目原创写作，不复制、不改编已有童话。站内插画由 AI 辅助生成，再经过统一挑选、裁切和压缩，尽量保持温柔一致的绘本风格。'
+    a: '一百二十篇故事均为本项目原创写作，不复制、不改编已有童话。站内插画由 AI 辅助生成，再经过统一挑选、裁切和压缩，尽量保持温柔一致的绘本风格。'
   },
   {
     q: '为什么没有登录、评论和点赞？',
@@ -31,7 +31,7 @@ export function renderAbout() {
   setSeo({
     title: '关于我们',
     description:
-      '掌心童话是一个原创中文儿童童话与亲子共读网站，收录30篇原创故事，不设账号、广告与追踪，收藏仅保存在本地浏览器。',
+      '掌心童话是一个原创中文儿童童话与亲子共读网站，收录120篇原创故事，不设账号、广告与追踪，收藏仅保存在本地浏览器。',
     path: '/about'
   });
 
@@ -76,7 +76,8 @@ export function renderAbout() {
           <h2>给睡前五分钟，<br />一个小小的去处</h2>
           <p>
             掌心童话收录了 ${getStoryCount()} 篇原创中文童话，分成${categories.length}个主题口袋：
-            森林里的秘密、小动物们的心事、天空与梦想、藏在生活里的温柔，以及长大一点点。
+            森林里的秘密、小动物们的心事、天空与梦想、藏在生活里的温柔、长大一点点，
+            还有海洋、四季、想象、节日与情绪里的小小故事。
           </p>
           <p>
             这些故事不急着教孩子什么。它们更愿意陪孩子坐一会儿：陪小刺猬等一个拥抱，
@@ -94,7 +95,7 @@ export function renderAbout() {
         <article class="about-value">
           <span class="about-value__num">01 · 原创</span>
           <h3>每一个故事，都自己长大</h3>
-          <p>三十篇故事独立创作，不同的主角、冲突和结尾。不套同一个模板，也不凑数。</p>
+          <p>${getStoryCount()} 篇故事独立创作，不同的主角、冲突和结尾。不套同一个模板，也不凑数。</p>
         </article>
         <article class="about-value">
           <span class="about-value__num">02 · 温柔</span>
@@ -121,7 +122,7 @@ export function renderAbout() {
       <div class="about-cta">
         ${icon('moon', 'home-closing__star home-closing__star--a')}
         <h2>今晚，留五分钟给一个故事</h2>
-        <p>不必读完三十篇。挑一篇顺眼的，靠在孩子身边，慢慢念给他听。</p>
+        <p>不必读完所有故事。挑一篇顺眼的，靠在孩子身边，慢慢念给他听。</p>
         <div class="home-closing__actions">
           <a class="btn btn--primary" href="#/stories">去故事馆 ${icon('arrowRight')}</a>
           <button type="button" class="btn btn--ghost" data-random-story>随机读一篇</button>

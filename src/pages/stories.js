@@ -138,7 +138,7 @@ export function renderStories(_params, query) {
   setSeo({
     title: '故事馆',
     description:
-      '走进掌心童话故事馆，按主题、标签或关键词，找到适合今晚的原创中文童话。收录30篇，适合5—9岁亲子共读。',
+      '走进掌心童话故事馆，按主题、标签或关键词，找到适合今晚的原创中文童话。收录120篇，适合5—9岁亲子共读。',
     path: '/stories'
   });
 
@@ -160,7 +160,7 @@ export function renderStories(_params, query) {
       <div class="container">
         ${icon('leaf', 'stories-page__sprig')}
         <span class="eyebrow">故事馆 · Story Library</span>
-        <h1>把三十个故事，装进一个大口袋</h1>
+        <h1>把一百二十个故事，装进一个大口袋</h1>
         <p class="page-hero__lede">
           按分类找，按标签找，或者只记得一只小狐狸、一场雨。都没关系，
           故事馆里的每一篇，都愿意等你慢慢找到它。

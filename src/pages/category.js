@@ -39,7 +39,7 @@ export function renderCategory(category) {
 
     <section class="category-hero">
       <div>
-        <span class="eyebrow">主题阅读 · 第 0${order} 辑</span>
+        <span class="eyebrow">主题阅读 · 第 ${String(order).padStart(2, '0')} 辑</span>
         <h1>${category.name}</h1>
         <p class="category-hero__desc">
           <span class="quote-font" style="color:var(--brown)">“${category.tagline}。”</span><br />

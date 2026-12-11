@@ -9,7 +9,7 @@ const today = new Date().toISOString().slice(0, 10);
 
 const storyIds = fs
   .readdirSync(storyFolder)
-  .filter((name) => /^story-\d{2}-.+\.js$/.test(name))
+  .filter((name) => /^story-\d{2,3}-.+\.js$/.test(name))
   .sort()
   .map((name) => {
     const source = fs.readFileSync(path.join(storyFolder, name), 'utf8');

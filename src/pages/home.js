@@ -85,7 +85,7 @@ export function renderHome() {
   setSeo({
     title: '',
     description:
-      '掌心童话收录30个原创中文童话，适合5—9岁孩子与父母亲子共读。森林、天空与日常生活里的小故事，温柔安静，陪孩子慢慢长大。',
+      '掌心童话收录120个原创中文童话，适合5—9岁孩子与父母亲子共读。森林、海洋、四季与日常里的小故事，温柔安静，陪孩子慢慢长大。',
     path: '/'
   });
 
@@ -183,8 +183,8 @@ export function renderHome() {
       <div class="section-head">
         <div class="section-head__text">
           <span class="eyebrow">主题口袋</span>
-          <h2>五个小小的主题口袋</h2>
-          <p>森林里的秘密、小动物们的心事、天空里的旅行，还有藏在生活里和成长路上的温柔。</p>
+          <h2>十个小小的主题口袋</h2>
+          <p>森林里的秘密、小动物们的心事、天空和海里的旅行，还有四季、节日、想象、情绪与成长路上的温柔。</p>
         </div>
         <a class="section-head__link" href="#/themes">逛逛主题阅读 ${icon('arrowRight')}</a>
       </div>

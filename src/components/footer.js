@@ -1,4 +1,5 @@
 import { categories } from '../data/categories.js';
+import { getStoryCount } from '../data/stories/index.js';
 import { icon, logoMark } from './icons.js';
 
 export function footerHtml() {
@@ -19,7 +20,7 @@ export function footerHtml() {
               <span class="brand__en">Palm Tales</span>
             </span>
           </a>
-          <p>三十个原创中文童话，写给5—9岁的孩子，也写给愿意蹲下来，和孩子一起看世界的大人。</p>
+          <p>${getStoryCount()} 个原创中文童话，写给5—9岁的孩子，也写给愿意蹲下来，和孩子一起看世界的大人。</p>
           <p class="footer-motto">把世界缩小一点，把想象放大一点。</p>
         </div>
         <div class="footer-col">

@@ -9,7 +9,7 @@ export function renderThemes() {
   setSeo({
     title: '主题阅读',
     description:
-      '森林秘密、动物朋友、天空与梦想、温暖日常、成长时光。五个主题口袋，帮孩子按心情挑一篇刚好的童话。',
+      '森林秘密、动物朋友、天空与梦想、温暖日常、成长时光、海洋奇遇、四季来信、想象工坊、节日灯火、情绪花园。十个主题口袋，帮孩子按心情挑一篇刚好的童话。',
     path: '/themes'
   });
 
@@ -23,7 +23,7 @@ export function renderThemes() {
           ${imageTag(category.cover, category.coverAlt, { width: 1024, height: 976 })}
         </figure>
         <div class="theme-row__text">
-          <span class="eyebrow">第 0${index + 1} 辑 · ${category.en}</span>
+          <span class="eyebrow">第 ${String(index + 1).padStart(2, '0')} 辑 · ${category.en}</span>
           <h2>${category.name}</h2>
           <p>${category.tagline}。${category.description}</p>
           <div class="theme-row__meta">
@@ -42,10 +42,10 @@ export function renderThemes() {
   <div class="container">
     <section class="page-hero page-hero--center">
       <span class="eyebrow">主题阅读 · Themes</span>
-      <h1>五个口袋，五种心情</h1>
+      <h1>十个口袋，十种心情</h1>
       <p class="page-hero__lede">
-        有的晚上想听森林里的悄悄话，有的晚上只想抱一抱。没关系，
-        按心情挑一个口袋，里面总有一篇刚好的故事。
+        有的晚上想听森林里的悄悄话，有的晚上想去海边吹吹风，有的晚上只想抱一抱。
+        没关系，按心情挑一个口袋，里面总有一篇刚好的故事。
       </p>
     </section>
 

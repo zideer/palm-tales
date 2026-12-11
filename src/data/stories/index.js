@@ -75,10 +75,10 @@ export function searchStories(query) {
 export const featuredIds = [
   'borrow-the-moon',
   'hedgehog-hug',
-  'moon-in-pond',
-  'fox-thanks',
   'dads-old-umbrella',
-  'last-snow'
+  'lighthouse-last-night',
+  'rabbit-lantern',
+  'angry-burr'
 ];
 
 export const featuredStories = featuredIds
