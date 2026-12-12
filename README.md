@@ -7,7 +7,7 @@
 一个温柔、安静、有一点诗意的原创中文儿童童话网站，收录 **120 个原创小故事**，  
 适合 **5—9 岁** 孩子阅读，也适合爸爸妈妈和孩子一起，慢慢读。
 
-[线上访问](https://zideer.github.io/palm-tales/) · [功能特性](#功能特性) · [本地运行](#本地运行) · [部署指南](#部署到-github-pages)
+[线上访问](https://zideer.github.io/palm-tales/) · [功能特性](#功能特性) · [本地运行](#本地运行) · [部署指南](#部署到静态站点托管)
 
 <img src="docs/screenshots/home-desktop.webp" alt="掌心童话首页：森林插画与“把世界缩小一点，把想象放大一点”的主标题" width="960" />
 
@@ -47,7 +47,7 @@
 
 ### 体验细节
 
-- 全站 Hash 路由（`#/...`），GitHub Pages 深链接刷新不白屏；
+- 全站 Hash 路由（`#/...`），静态站点托管深链接刷新不白屏；
 - 自定义 404 页面 + `public/404.html` 兜底重定向；
 - 移动端汉堡菜单、返回顶部按钮、柔和的出现动画与纸纹质感；
 - 图片懒加载、加载失败自动切换到本地占位图；
@@ -117,7 +117,7 @@
 
 ```text
 palm-tales/
-├─ .github/workflows/deploy.yml   # GitHub Pages 自动构建与部署
+├─ .github/workflows/deploy.yml   # 静态站点托管自动构建与部署
 ├─ docs/screenshots/              # README 使用的真实截图（WebP）
 ├─ public/
 │  ├─ 404.html                    # Pages 兜底重定向页
@@ -180,16 +180,16 @@ npm run sitemap    # 手动重新生成 public/sitemap.xml
 
 ---
 
-## 部署到 GitHub Pages
+## 部署到静态站点托管
 
 项目已内置 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)，推送到 `main` 分支即自动构建并发布。
 
 ### 一次性配置
 
-1. 在 GitHub 新建仓库 `palm-tales`，把本项目推送到 `main` 分支；
+1. 新建仓库 `palm-tales`，把本项目推送到 `main` 分支；
 2. 打开仓库 **Settings → Pages**；
-3. 在 **Build and deployment** 中，把 **Source** 设为 **GitHub Actions**；
-4. 回到 **Actions** 页面，等待 `Deploy to GitHub Pages` 工作流完成；
+3. 在 **Build and deployment** 中，把 **Source** 设为 **自动化工作流**；
+4. 回到 **Actions** 页面，等待 `站点部署工作流`完成；
 5. 访问 `https://<用户名>.github.io/palm-tales/`。
 
 工作流做了这些事：
