@@ -107,6 +107,21 @@ export function renderStoryDetail(story) {
           data-fav-title="${title}"
           aria-pressed="false"
         >${icon('heart')}<span data-fav-text>收藏这篇</span></button>
+        <button
+          type="button"
+          class="fav-btn story-tool-btn"
+          data-read-aloud
+          aria-pressed="false"
+          aria-label="朗读故事"
+          title="用浏览器朗读这篇故事"
+        >${icon('headphones')}</button>
+        <button
+          type="button"
+          class="fav-btn story-tool-btn"
+          data-print-story
+          aria-label="打印故事"
+          title="打印插图和故事正文"
+        >${icon('printer')}</button>
         <button type="button" class="text-link" data-random-story>${icon('shuffle')} 随便读一篇</button>
       </div>
 
@@ -165,6 +180,74 @@ export function renderStoryDetail(story) {
       const progressBar = document.getElementById('readingProgress');
       const percent = document.getElementById('readingPercent');
       const fontButtons = document.querySelectorAll('.font-btn');
+      const readButton = document.querySelector('[data-read-aloud]');
+      const printButton = document.querySelector('[data-print-story]');
+      const speechSynthesis = window.speechSynthesis;
+      const canSpeak = Boolean(speechSynthesis && typeof SpeechSynthesisUtterance === 'function');
+      let currentUtterance = null;
+
+      const setReadButtonState = (reading) => {
+        if (!readButton) return;
+        readButton.classList.toggle('is-active', reading);
+        readButton.setAttribute('aria-pressed', String(reading));
+        readButton.setAttribute('aria-label', reading ? '停止朗读' : '朗读故事');
+        readButton.title = reading ? '停止朗读' : '用浏览器朗读这篇故事';
+      };
+
+      const stopReading = () => {
+        if (!canSpeak) return;
+        speechSynthesis.cancel();
+        currentUtterance = null;
+        setReadButtonState(false);
+      };
+
+      const startReading = () => {
+        if (!canSpeak) return;
+        speechSynthesis.cancel();
+
+        const nextUtterance = new SpeechSynthesisUtterance(
+          [story.title, ...story.paragraphs].join(' ')
+        );
+        nextUtterance.lang = 'zh-CN';
+        nextUtterance.rate = 0.92;
+        nextUtterance.pitch = 1.02;
+
+        const voices = speechSynthesis.getVoices();
+        const chineseVoice =
+          voices.find((voice) =>
+            voice.lang.toLowerCase().replace('_', '-').startsWith('zh-cn')
+          ) ||
+          voices.find((voice) => voice.lang.toLowerCase().startsWith('zh'));
+        if (chineseVoice) nextUtterance.voice = chineseVoice;
+
+        const finish = () => {
+          if (currentUtterance !== nextUtterance) return;
+          currentUtterance = null;
+          setReadButtonState(false);
+        };
+        nextUtterance.onend = finish;
+        nextUtterance.onerror = finish;
+
+        currentUtterance = nextUtterance;
+        setReadButtonState(true);
+        speechSynthesis.speak(nextUtterance);
+      };
+
+      if (readButton) {
+        if (!canSpeak) {
+          readButton.disabled = true;
+          readButton.title = '当前浏览器不支持朗读';
+        } else {
+          readButton.addEventListener('click', () => {
+            if (currentUtterance) stopReading();
+            else startReading();
+          });
+        }
+      }
+
+      if (printButton) {
+        printButton.addEventListener('click', () => window.print());
+      }
 
       fontButtons.forEach((button) => {
         button.addEventListener('click', () => {
@@ -198,6 +281,7 @@ export function renderStoryDetail(story) {
       updateProgress();
 
       return () => {
+        stopReading();
         window.removeEventListener('scroll', onScroll);
         window.removeEventListener('resize', onScroll);
         if (frame) window.cancelAnimationFrame(frame);

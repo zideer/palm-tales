@@ -34,8 +34,9 @@ export const icons = {
   shuffle: `<svg viewBox="0 0 24 24" ${stroke} aria-hidden="true"><path d="M3.5 6.5h3.1c1.4 0 2.2.7 3.1 2l4.6 7c.9 1.3 1.7 2 3.1 2h3.1"/><path d="M3.5 17.5h3.1c1.4 0 2.2-.7 3.1-2l.7-1.1"/><path d="M14 9.5l.4-.6c.9-1.3 1.7-2 3.1-2h3.1"/><path d="m17.5 4 3 2.5-3 2.5M17.5 13.5l3 2.5-3 2.5"/></svg>`,
   close: `<svg viewBox="0 0 24 24" ${stroke} aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>`,
   home: `<svg viewBox="0 0 24 24" ${stroke} aria-hidden="true"><path d="m4 11 8-7 8 7"/><path d="M6 9.8V20h12V9.8"/><path d="M10 20v-5.6h4V20"/></svg>`,
-  github: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2a9.9 9.9 0 0 0-3.1 19.3c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-5A3.9 3.9 0 0 1 6.9 7.7a3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5.1 0c1.9-1.3 2.8-1 2.8-1a3.6 3.6 0 0 1 .1 2.7 3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A9.9 9.9 0 0 0 12 2.2Z"/></svg>`,
-  heartSmall: `<svg viewBox="0 0 24 24" ${stroke} aria-hidden="true"><path d="M12 20.2S4.6 15.6 4.6 10.5A4.1 4.1 0 0 1 12 8a4.1 4.1 0 0 1 7.4 2.5c0 5.1-7.4 9.7-7.4 9.7Z"/></svg>`
+  heartSmall: `<svg viewBox="0 0 24 24" ${stroke} aria-hidden="true"><path d="M12 20.2S4.6 15.6 4.6 10.5A4.1 4.1 0 0 1 12 8a4.1 4.1 0 0 1 7.4 2.5c0 5.1-7.4 9.7-7.4 9.7Z"/></svg>`,
+  headphones: `<svg viewBox="0 0 24 24" ${stroke} aria-hidden="true"><path d="M5 14v-2a7 7 0 0 1 14 0v2"/><rect x="3.2" y="13.5" width="3.6" height="6" rx="1.8"/><rect x="17.2" y="13.5" width="3.6" height="6" rx="1.8"/></svg>`,
+  printer: `<svg viewBox="0 0 24 24" ${stroke} aria-hidden="true"><path d="M7 8V4h10v4"/><path d="M6.5 17H5a2 2 0 0 1-2-2v-4a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v4a2 2 0 0 1-2 2h-1.5"/><path d="M7 14h10v6H7z"/><path d="M17 11.5h.01"/></svg>`
 };
 
 export function icon(name, className = '') {

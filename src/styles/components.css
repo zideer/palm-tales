@@ -265,6 +265,17 @@
   border-color: var(--coral);
 }
 
+.story-tool-btn.is-active {
+  color: var(--sage-ink);
+  background: var(--sage-pale);
+  border-color: var(--sage);
+}
+
+.story-tool-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
 /* ---------- 筛选碎片 ---------- */
 .chip-row {
   display: flex;

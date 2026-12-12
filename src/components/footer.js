@@ -37,7 +37,6 @@ export function footerHtml() {
         <div class="footer-col">
           <h3>关于</h3>
           <a href="#/about">关于我们</a>
-          <a href="https://github.com/zideer/palm-tales" target="_blank" rel="noopener noreferrer">GitHub 项目 ${icon('github')}</a>
           <a href="#/about">共读建议</a>
           <button type="button" class="footer-top-link" data-footer-top>回到顶部 ${icon('arrowUp')}</button>
         </div>

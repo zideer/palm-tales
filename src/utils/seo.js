@@ -1,11 +1,14 @@
-export const SITE_URL = 'https://zideer.github.io/palm-tales/';
+const BASE_URL = import.meta.env.BASE_URL || '/';
 const SITE_NAME = '掌心童话 Palm Tales';
 const DEFAULT_DESCRIPTION =
   '掌心童话是一个原创中文儿童童话网站，收录30个温柔的小故事，适合5—9岁孩子与父母亲子共读。';
-const DEFAULT_IMAGE = `${SITE_URL}images/hero/hero-forest.webp`;
+
+function siteUrl() {
+  return new URL(BASE_URL, window.location.href).href;
+}
 
 export function absoluteImage(path) {
-  return `${SITE_URL}images/${path}`;
+  return new URL(`images/${path}`, siteUrl()).href;
 }
 
 function setMeta(selector, attribute, value) {
@@ -19,10 +22,15 @@ function setMeta(selector, attribute, value) {
   element.setAttribute(attribute, value);
 }
 
-export function setSeo({ title, description = DEFAULT_DESCRIPTION, image = DEFAULT_IMAGE, path = '/' } = {}) {
+export function setSeo({
+  title,
+  description = DEFAULT_DESCRIPTION,
+  image = absoluteImage('hero/hero-forest.webp'),
+  path = '/'
+} = {}) {
   const fullTitle = title ? `${title} · ${SITE_NAME}` : `${SITE_NAME} · 把世界缩小一点，把想象放大一点`;
   document.title = fullTitle;
-  const url = `${SITE_URL}${path.startsWith('#') ? path : `#${path}`}`;
+  const url = `${siteUrl()}${path.startsWith('#') ? path : `#${path}`}`;
 
   setMeta('meta[name="description"]', 'content', description);
   setMeta('meta[property="og:title"]', 'content', fullTitle);

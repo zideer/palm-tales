@@ -4,7 +4,10 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const storyFolder = path.join(root, 'src', 'data', 'stories');
-const base = 'https://zideer.github.io/palm-tales/';
+const configuredSiteUrl = process.env.SITE_URL;
+const base = configuredSiteUrl
+  ? `${configuredSiteUrl.replace(/\/+$/, '')}/`
+  : '/palm-tales/';
 const today = new Date().toISOString().slice(0, 10);
 
 const storyIds = fs

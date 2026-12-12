@@ -131,7 +131,6 @@ export function renderAbout() {
 
       <p class="about-fineprint">
         掌心童话是原创儿童文学与亲子阅读项目，不提供广告、付费、登录或数据收集服务。
-        欢迎在 <a href="https://github.com/zideer/palm-tales" target="_blank" rel="noopener noreferrer">GitHub</a> 上查看项目源码与内容说明。
       </p>
     </section>
   </div>`;
